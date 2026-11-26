@@ -1,0 +1,23 @@
+[
+  {
+    "id": "single",
+    "name": "Single",
+    "max_occupancy": 2,
+    "count": 30,
+    "rank": 1
+  },
+  {
+    "id": "double",
+    "name": "Double",
+    "max_occupancy": 2,
+    "count": 50,
+    "rank": 2
+  },
+  {
+    "id": "twin",
+    "name": "Twin",
+    "max_occupancy": 2,
+    "count": 40,
+    "rank": 3
+  }
+]

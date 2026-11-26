@@ -1,0 +1,39 @@
+{
+  "arrival": "2027-05-20",
+  "departure": "2027-05-23",
+  "rooms": 60,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 30
+    },
+    {
+      "room_type": "twin",
+      "rooms": 30
+    }
+  ],
+  "guests": 90,
+  "meals": [
+    {
+      "meal": "breakfast",
+      "days": 3,
+      "guests": null
+    },
+    {
+      "meal": "dinner",
+      "days": 1,
+      "guests": null
+    }
+  ],
+  "company": "Riverside Rovers FC",
+  "group_type": "sports",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "en",
+  "confidence": 0.96,
+  "summary": "Football club, 60 rooms for 3 nights, breakfast and a team dinner for 90."
+}

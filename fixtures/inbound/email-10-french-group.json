@@ -1,0 +1,26 @@
+{
+  "id": "grp-10",
+  "thread_id": "<grp-10@mail.example.com>",
+  "message_id": "<grp-10@mail.example.com>",
+  "from": "camille.lefevre@example.com",
+  "from_name": "Camille Lefevre",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Demande de devis pour un groupe",
+  "body": "Bonjour,\n\nNous cherchons 10 chambres doubles du 7 au 10 juin 2027 pour un groupe de 20 personnes, avec le petit-déjeuner. Pouvez-vous nous envoyer un devis ?\n\nCordialement,\nCamille Lefevre",
+  "received_at": "2027-03-09T12:15:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-10@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

@@ -1,0 +1,66 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_f76f71d6ef76c5de_1",
+  "dedup_key": "f76f71d6ef76c5de",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-03-02T14:06:00Z",
+  "updated_at": "2027-03-02T14:06:00Z",
+  "expires_at": "2027-03-02T18:06:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<grp-01@mail.example.com>",
+    "thread_id": "<grp-01@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "priya.raman@lakeside-retreats.example.com",
+    "from_name": "Priya Raman",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Group stay 13-16 May, 24 guests",
+    "received_at": "2027-03-02T14:05:00Z",
+    "language": "en",
+    "body_text": "Hello,\n\nI am organizing a weekend retreat for 24 people, from Thursday 13 May to Sunday 16 May 2027. We would need 8 double rooms and 4 twin rooms. We would like breakfast every morning and one group dinner on the Friday for all 24 of us. One guest is vegetarian.\n\nCould you send us a quote?\n\nThank you,\nPriya Raman\nLakeside Retreats",
+    "auto_submitted": false,
+    "attachments": [
+      {
+        "filename": "rooming-draft.xlsx",
+        "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size_bytes": 18211,
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "path": ""
+      }
+    ]
+  },
+  "route": {
+    "agent": "groups",
+    "intent": "group_booking",
+    "confidence": 0.93,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [
+      "rate_availability"
+    ],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-03-02T14:06:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: group_booking 0.93 -> groups"
+    }
+  ],
+  "result": null
+}

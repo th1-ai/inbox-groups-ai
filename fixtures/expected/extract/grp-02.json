@@ -1,0 +1,28 @@
+{
+  "arrival": "2027-06-08",
+  "departure": "2027-06-13",
+  "rooms": 8,
+  "rooms_by_night": [],
+  "room_nights": 40,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 6
+    },
+    {
+      "room_type": "single",
+      "rooms": 2
+    }
+  ],
+  "guests": null,
+  "meals": [],
+  "company": "Acme Logistics",
+  "group_type": "corporate",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "en",
+  "confidence": 0.93,
+  "summary": "Corporate training week, 8 rooms for 5 nights, asks for the corporate rate."
+}

@@ -1,0 +1,30 @@
+{
+  "arrival": "2027-06-07",
+  "departure": "2027-06-10",
+  "rooms": 10,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 10
+    }
+  ],
+  "guests": 20,
+  "meals": [
+    {
+      "meal": "breakfast",
+      "days": 3,
+      "guests": null
+    }
+  ],
+  "company": null,
+  "group_type": "leisure",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "fr",
+  "confidence": 0.9,
+  "summary": "Group of 20, 10 double rooms, 7 to 10 June, breakfast (written in French)."
+}

@@ -1,0 +1,4 @@
+company,email_domain,room_type_id,rate,valid_from,valid_to,breakfast_included,notes
+Acme Logistics,acme-logistics.example.com,single,159,2027-01-01,2027-12-31,yes,Invented example contract
+Acme Logistics,acme-logistics.example.com,double,179,2027-01-01,2027-12-31,yes,Invented example contract
+Acme Logistics,acme-logistics.example.com,twin,179,2027-01-01,2027-12-31,yes,Invented example contract

@@ -1,0 +1,34 @@
+{
+  "arrival": null,
+  "departure": null,
+  "rooms": 15,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 11
+    },
+    {
+      "room_type": "twin",
+      "rooms": 4
+    }
+  ],
+  "guests": null,
+  "meals": [
+    {
+      "meal": "lunch",
+      "days": 1,
+      "guests": null
+    }
+  ],
+  "company": null,
+  "group_type": "other",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "changes",
+  "language": "en",
+  "confidence": 0.95,
+  "summary": "Adds 3 double rooms and a working lunch on the Friday."
+}

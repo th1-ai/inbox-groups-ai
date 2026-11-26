@@ -1,0 +1,9 @@
+{
+  "greeting": "Dear Tom,",
+  "included": "Thank you for your request for the team. The quote below covers 60 rooms for 3 nights, breakfast each morning and a team dinner on the first night.",
+  "next_steps": "Our sales team will contact you to go through the details of a block of this size. This quote is open until the option date shown in the quote. To confirm, please reply to this email in writing. The rooms are not held until we receive your written confirmation.",
+  "needs_human": false,
+  "notes": [
+    "Large block: the sales team decides before anything is sent."
+  ]
+}

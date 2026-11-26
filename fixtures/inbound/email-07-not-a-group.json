@@ -1,0 +1,26 @@
+{
+  "id": "grp-07",
+  "thread_id": "<grp-07@mail.example.com>",
+  "message_id": "<grp-07@mail.example.com>",
+  "from": "sam.ito@example.com",
+  "from_name": "Sam Ito",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Spa day for two",
+  "body": "Hello, do you have a pool or a spa? I would like to book a spa day for two next Saturday.\n\nSam",
+  "received_at": "2027-03-04T15:30:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-07@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

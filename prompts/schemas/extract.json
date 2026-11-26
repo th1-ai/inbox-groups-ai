@@ -1,0 +1,58 @@
+{
+  "type": "object",
+  "properties": {
+    "arrival": {"type": ["string", "null"]},
+    "departure": {"type": ["string", "null"]},
+    "rooms": {"type": ["integer", "null"], "minimum": 0},
+    "rooms_by_night": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {"date": {"type": "string"}, "rooms": {"type": "integer", "minimum": 0}},
+        "required": ["date", "rooms"],
+        "additionalProperties": false
+      }
+    },
+    "room_nights": {"type": ["integer", "null"], "minimum": 0},
+    "room_mix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {"room_type": {"type": "string"}, "rooms": {"type": "integer", "minimum": 0}},
+        "required": ["room_type", "rooms"],
+        "additionalProperties": false
+      }
+    },
+    "guests": {"type": ["integer", "null"], "minimum": 0},
+    "meals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "meal": {"type": "string", "enum": ["breakfast", "lunch", "dinner", "coffee_break"]},
+          "days": {"type": "integer", "minimum": 1},
+          "guests": {"type": ["integer", "null"], "minimum": 0}
+        },
+        "required": ["meal", "days"],
+        "additionalProperties": false
+      }
+    },
+    "company": {"type": ["string", "null"]},
+    "group_type": {
+      "type": "string",
+      "enum": ["leisure", "corporate", "sports", "tour", "crew", "other"]
+    },
+    "budget": {"type": ["number", "null"]},
+    "flexible_dates": {"type": "boolean"},
+    "questions": {"type": "array", "items": {"type": "string", "maxLength": 300}},
+    "reply_kind": {
+      "type": "string",
+      "enum": ["new_request", "changes", "accept", "decline", "question", "other"]
+    },
+    "language": {"type": "string", "minLength": 2, "maxLength": 2},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "summary": {"type": "string", "maxLength": 300}
+  },
+  "required": ["confidence", "language", "reply_kind"],
+  "additionalProperties": false
+}

@@ -1,0 +1,58 @@
+{
+  "contract": "inbox-handoff/1",
+  "handoff_id": "ho_462b507d3f568543_1",
+  "dedup_key": "462b507d3f568543",
+  "hop": 1,
+  "status": "queued",
+  "created_at": "2027-03-02T14:06:00Z",
+  "updated_at": "2027-03-02T14:06:00Z",
+  "expires_at": "2027-03-02T18:06:00Z",
+  "attempts": 0,
+  "mailbox": {
+    "name": "reservations",
+    "address": "reservations@example.com"
+  },
+  "email": {
+    "message_id_header": "<grp-06@mail.example.com>",
+    "thread_id": "<grp-06@mail.example.com>",
+    "in_reply_to": "",
+    "references": "",
+    "from_email": "jo.lindqvist@example.com",
+    "from_name": "Jo Lindqvist",
+    "to": [
+      "reservations@example.com"
+    ],
+    "cc": [],
+    "subject": "Rooms for a family reunion",
+    "received_at": "2027-03-04T13:00:00Z",
+    "language": "en",
+    "body_text": "Hi, we are a family of 8 and would like 3 rooms from 10 to 12 June 2027. What are your rates?\n\nJo",
+    "auto_submitted": false,
+    "attachments": []
+  },
+  "route": {
+    "agent": "groups",
+    "intent": "group_booking",
+    "confidence": 0.93,
+    "needs_person": false,
+    "reasons": [],
+    "decided_by": "llm",
+    "rule": "",
+    "secondary_intents": [
+      "rate_availability"
+    ],
+    "facts": {},
+    "reservation_ref": "",
+    "quote_id": "",
+    "tried_agents": []
+  },
+  "history": [
+    {
+      "at": "2027-03-02T14:06:00Z",
+      "by": "inbox-router-ai",
+      "status": "queued",
+      "note": "llm: group_booking 0.93 -> groups"
+    }
+  ],
+  "result": null
+}

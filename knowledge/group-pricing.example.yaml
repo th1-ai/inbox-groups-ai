@@ -1,0 +1,27 @@
+# group-pricing.yaml - how a group rate is worked out.
+# Copy to knowledge/group-pricing.yaml and edit. Every number is an example.
+#
+# Group rate for one night and room type = BAR price x (1 - discount),
+# rounded to whole currency units, never below the floor for that room type.
+
+# The discount depends on the PEAK number of rooms the group needs on any night.
+size_bands:
+  - {min_rooms: 5,  max_rooms: 9,  discount: 0.10}
+  - {min_rooms: 10, max_rooms: 19, discount: 0.12}
+  - {min_rooms: 20, max_rooms: 40, discount: 0.15}
+
+# A date range with its own discount replaces the size band for those nights.
+# discount: 0 means "no group discount in this period".
+season_overrides:
+  - {label: "Holiday weekend", from: "2027-05-26", to: "2027-05-31", discount: 0}
+
+# The group rate is never lower than this, per room type id (see the PMS room types).
+floor_per_room_night:
+  single: 150
+  double: 180
+  twin: 180
+default_floor: 150
+
+# Added on top of rooms and meals. Use your real rate; this one is an example.
+tax_pct: 12.0
+tax_label: "Taxes and fees"

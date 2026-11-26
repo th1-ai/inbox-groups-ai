@@ -1,0 +1,26 @@
+{
+  "id": "grp-03",
+  "thread_id": "<grp-03@mail.example.com>",
+  "message_id": "<grp-03@mail.example.com>",
+  "from": "tom.alvarez@riverside-rovers.example.com",
+  "from_name": "Tom Alvarez",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Block of 60 rooms 20-23 May for our football club",
+  "body": "Hello,\n\nRiverside Rovers FC is travelling to a tournament and needs 60 rooms from 20 May to 23 May 2027: 30 doubles and 30 twins. Breakfast and a team dinner on the first night for 90 people. Please quote.\n\nTom Alvarez\nTeam manager",
+  "received_at": "2027-03-03T16:45:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-03@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

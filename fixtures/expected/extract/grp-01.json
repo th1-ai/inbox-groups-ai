@@ -1,0 +1,39 @@
+{
+  "arrival": "2027-05-13",
+  "departure": "2027-05-16",
+  "rooms": 12,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 8
+    },
+    {
+      "room_type": "twin",
+      "rooms": 4
+    }
+  ],
+  "guests": 24,
+  "meals": [
+    {
+      "meal": "breakfast",
+      "days": 3,
+      "guests": null
+    },
+    {
+      "meal": "dinner",
+      "days": 1,
+      "guests": null
+    }
+  ],
+  "company": "Lakeside Retreats",
+  "group_type": "leisure",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "en",
+  "confidence": 0.95,
+  "summary": "Retreat for 24 guests, 12 rooms, 13 to 16 May, breakfast and one dinner."
+}

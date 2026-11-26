@@ -1,0 +1,26 @@
+{
+  "id": "grp-06",
+  "thread_id": "<grp-06@mail.example.com>",
+  "message_id": "<grp-06@mail.example.com>",
+  "from": "jo.lindqvist@example.com",
+  "from_name": "Jo Lindqvist",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Rooms for a family reunion",
+  "body": "Hi, we are a family of 8 and would like 3 rooms from 10 to 12 June 2027. What are your rates?\n\nJo",
+  "received_at": "2027-03-04T13:00:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-06@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

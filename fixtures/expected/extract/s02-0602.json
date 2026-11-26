@@ -1,0 +1,21 @@
+{
+  "arrival": null,
+  "departure": null,
+  "rooms": null,
+  "rooms_by_night": [],
+  "room_nights": 40,
+  "room_mix": [],
+  "meals": [],
+  "budget": null,
+  "flexible_dates": false,
+  "reply_kind": "new_request",
+  "language": "en",
+  "guests": null,
+  "company": "Tanaka Logistics",
+  "group_type": "corporate",
+  "questions": [
+    "Do you offer a corporate rate with a guaranteed discount?"
+  ],
+  "confidence": 0.9,
+  "summary": "Annual corporate rate for about 40 room nights a year; no dates."
+}

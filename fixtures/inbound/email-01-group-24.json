@@ -1,0 +1,35 @@
+{
+  "id": "grp-01",
+  "thread_id": "<grp-01@mail.example.com>",
+  "message_id": "<grp-01@mail.example.com>",
+  "from": "priya.raman@lakeside-retreats.example.com",
+  "from_name": "Priya Raman",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Group stay 13-16 May, 24 guests",
+  "body": "Hello,\n\nI am organizing a weekend retreat for 24 people, from Thursday 13 May to Sunday 16 May 2027. We would need 8 double rooms and 4 twin rooms. We would like breakfast every morning and one group dinner on the Friday for all 24 of us. One guest is vegetarian.\n\nCould you send us a quote?\n\nThank you,\nPriya Raman\nLakeside Retreats",
+  "received_at": "2027-03-02T14:05:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-01@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": "",
+  "attachments": [
+    {
+      "filename": "rooming-draft.xlsx",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size_bytes": 18211,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "path": ""
+    }
+  ]
+}

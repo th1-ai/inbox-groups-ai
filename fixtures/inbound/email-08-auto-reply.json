@@ -1,0 +1,26 @@
+{
+  "id": "grp-08",
+  "thread_id": "<grp-08@mail.example.com>",
+  "message_id": "<grp-08@mail.example.com>",
+  "from": "priya.raman@lakeside-retreats.example.com",
+  "from_name": "Priya Raman",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Automatic reply: Group stay 13-16 May",
+  "body": "I am out of the office until 15 March with limited access to email.",
+  "received_at": "2027-03-05T07:00:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-08@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "auto-replied",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

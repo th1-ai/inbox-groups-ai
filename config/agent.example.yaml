@@ -1,0 +1,68 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Groups AI's own knobs. `make setup` copies this to
+# config/agent.yaml; edit that copy, this example stays as a clean reference.
+#
+# Inbox Groups AI reads group and corporate requests, works out a full quote
+# (rooms, meals, terms) with plain rules, and drafts the reply. It never sends
+# on its own: every guest email is a draft that waits for your team.
+# ---------------------------------------------------------------------------
+
+# Guest-facing sends are LOCKED to draft in this release (the whole Inbox Engine
+# pack works this way). Setting `send` here is refused with a one-line error.
+autonomy:
+  reply_email: draft
+
+# Where the work comes from.
+#   auto    use the router's handoff folder when the router is running,
+#           otherwise read the mailboxes below yourself
+#   handoff only read <handoff.dir>/queue/groups/ (a router feeds this agent)
+#   imap    only read the mailboxes below and decide with the gate prompt
+intake:
+  mode: auto
+  gate_confidence: 0.80      # imap mode: the gate must be at least this sure
+
+# The shared folder every agent in the pack reads and writes (contract
+# inbox-handoff/1). Relative paths start at this repo's root.
+# `python3 tools/handoff.py init` creates it when you run without a router.
+handoff:
+  dir: ../inbox-handoff
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# Mailboxes this agent reads in imap mode. The credentials of each one come
+# from <env_prefix>EMAIL_ADDRESS, <env_prefix>EMAIL_PASSWORD, <env_prefix>IMAP_HOST
+# and so on (see .env.example). An empty env_prefix uses the plain variables.
+mailboxes:
+  - name: reservations
+    address: reservations@example.com
+    env_prefix: ""
+  # - name: sales
+  #   address: sales@example.com
+  #   env_prefix: "SALES_"
+
+# Mail from these sender domains is machine mail on purpose (booking notices).
+# The shared prefilter never throws it away as "auto mail".
+ota:
+  sender_domains: [booking.com, expedia.com]
+
+# The group rules. Every number here is yours to change.
+groups:
+  min_rooms: 5                  # peak rooms below this go back to the enquiry desk
+  max_auto_rooms: 40            # peak rooms above this: a person decides (quote still built)
+  max_share_of_available: 0.30  # group takes more than this share of what is left on a night: a person decides
+  release_days: 21              # release date = arrival minus this many days
+  attrition_pct: 10             # share of the rooms the group may drop at the release date
+  option_days: 7                # the quote stays open this many days
+  extract_confidence: 0.80      # below this the extract is not trusted: a person decides
+  guests_per_room_default: 2    # used only when the email gives no guest count
+  default_room_type: double     # used when the email gives no room mix
+
+# Each job `make schedule ARGS="--all"` prints a scheduler snippet for.
+schedule:
+  main:
+    command: tools/run.py --once
+    cadence: every-5-min

@@ -1,0 +1,19 @@
+{
+  "arrival": "2026-08-09",
+  "departure": "2026-08-11",
+  "rooms": 6,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [],
+  "meals": [],
+  "budget": null,
+  "flexible_dates": false,
+  "reply_kind": "new_request",
+  "language": "en",
+  "guests": 12,
+  "company": null,
+  "group_type": "leisure",
+  "questions": [],
+  "confidence": 0.93,
+  "summary": "Wedding guests, 6 rooms for 2 nights, 9 to 11 August."
+}

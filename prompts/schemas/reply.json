@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "greeting": {"type": "string", "minLength": 1, "maxLength": 120},
+    "included": {"type": "string", "minLength": 1, "maxLength": 1200},
+    "next_steps": {"type": "string", "minLength": 1, "maxLength": 1200},
+    "needs_human": {"type": "boolean"},
+    "notes": {"type": "array", "items": {"type": "string", "maxLength": 300}}
+  },
+  "required": ["greeting", "included", "next_steps", "needs_human"],
+  "additionalProperties": false
+}

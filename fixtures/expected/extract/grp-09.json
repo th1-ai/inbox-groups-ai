@@ -1,0 +1,19 @@
+{
+  "arrival": null,
+  "departure": null,
+  "rooms": null,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [],
+  "guests": null,
+  "meals": [],
+  "company": null,
+  "group_type": "other",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "accept",
+  "language": "en",
+  "confidence": 0.95,
+  "summary": "The sender accepts the quote and asks for the contract."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "grp-11",
+  "thread_id": "<grp-11@mail.example.com>",
+  "message_id": "<grp-11@mail.example.com>",
+  "from": "lucia.herrera@example.com",
+  "from_name": "Lucia Herrera",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Cotización para un grupo de 12 habitaciones",
+  "body": "Hola,\n\nNecesitamos 12 habitaciones dobles del 14 al 17 de junio de 2027 para una reunión familiar de 24 personas. Queremos desayuno todos los días. ¿Pueden enviarnos una cotización?\n\nGracias,\nLucia Herrera",
+  "received_at": "2027-03-09T15:40:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-11@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

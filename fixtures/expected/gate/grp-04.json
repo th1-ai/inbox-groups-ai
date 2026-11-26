@@ -1,0 +1,7 @@
+{
+  "is_mine": true,
+  "intent": "group_booking",
+  "confidence": 0.92,
+  "needs_person": false,
+  "reasons": []
+}

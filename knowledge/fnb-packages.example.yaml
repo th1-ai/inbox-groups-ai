@@ -1,0 +1,26 @@
+# fnb-packages.yaml - meals a group can add to the quote.
+# Copy to knowledge/fnb-packages.yaml and edit. Prices are per person, example values.
+#
+# A meal line = price x guests x days. A meal for fewer guests than min_guests
+# is left out of the quote with a note.
+
+# true: every rate you sell already includes breakfast, so it is never charged.
+breakfast_included_in_rate: false
+
+packages:
+  breakfast:
+    label: "Buffet breakfast"
+    price_per_person: 24
+    min_guests: 10
+  lunch:
+    label: "Working lunch"
+    price_per_person: 38
+    min_guests: 10
+  dinner:
+    label: "Three-course dinner"
+    price_per_person: 72
+    min_guests: 15
+  coffee_break:
+    label: "Coffee break"
+    price_per_person: 14
+    min_guests: 8

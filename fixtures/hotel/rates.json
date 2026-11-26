@@ -1,0 +1,1406 @@
+[
+  {
+    "date": "2027-05-10",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-10",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-10",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-11",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-11",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-11",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-12",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-12",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-12",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-13",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-13",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-13",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-14",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-14",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-14",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-15",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-15",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-15",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-16",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-16",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-16",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-17",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-17",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-17",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-18",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-18",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-18",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-19",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-19",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-19",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-20",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-20",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-20",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-21",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-21",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-21",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-22",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-22",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-22",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-23",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-23",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-23",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-24",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-24",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-24",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-25",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-25",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-25",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-26",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-26",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-26",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-27",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-27",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-27",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-28",
+    "room_type_id": "single",
+    "price": 249,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-28",
+    "room_type_id": "double",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-28",
+    "room_type_id": "twin",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-29",
+    "room_type_id": "single",
+    "price": 249,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-29",
+    "room_type_id": "double",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-29",
+    "room_type_id": "twin",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-30",
+    "room_type_id": "single",
+    "price": 249,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-30",
+    "room_type_id": "double",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-30",
+    "room_type_id": "twin",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-05-31",
+    "room_type_id": "single",
+    "price": 249,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-05-31",
+    "room_type_id": "double",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-05-31",
+    "room_type_id": "twin",
+    "price": 279,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-01",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-01",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-01",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-02",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-02",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-02",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-03",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-03",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-03",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-04",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-04",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-04",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-05",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-05",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-05",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-06",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-06",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-06",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-07",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-07",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-07",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-08",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-08",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-08",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-09",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-09",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-09",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-10",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-10",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-10",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-11",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-11",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-11",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-12",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-12",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-12",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-13",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-13",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-13",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-14",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-14",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-14",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-15",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-15",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-15",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-16",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-16",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-16",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-17",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-17",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-17",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-18",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-18",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-18",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-19",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-19",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-19",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-20",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-20",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-20",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-21",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-21",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-21",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-22",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-22",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-22",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-23",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-23",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-23",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-24",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-24",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-24",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-25",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-25",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-25",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-26",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-26",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-26",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-27",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-27",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-27",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-28",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-28",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-28",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-29",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-29",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-29",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  },
+  {
+    "date": "2027-06-30",
+    "room_type_id": "single",
+    "price": 209,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 24,
+    "closed": false
+  },
+  {
+    "date": "2027-06-30",
+    "room_type_id": "double",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 40,
+    "closed": false
+  },
+  {
+    "date": "2027-06-30",
+    "room_type_id": "twin",
+    "price": 239,
+    "currency": "USD",
+    "min_los": 1,
+    "available": 32,
+    "closed": false
+  }
+]

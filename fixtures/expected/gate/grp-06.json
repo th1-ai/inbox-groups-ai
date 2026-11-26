@@ -1,0 +1,9 @@
+{
+  "is_mine": false,
+  "intent": "other",
+  "confidence": 0.9,
+  "needs_person": false,
+  "reasons": [
+    "asks for 3 rooms, below the 5 room minimum for a group"
+  ]
+}

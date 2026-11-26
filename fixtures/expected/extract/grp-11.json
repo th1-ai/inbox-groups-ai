@@ -1,0 +1,30 @@
+{
+  "arrival": "2027-06-14",
+  "departure": "2027-06-17",
+  "rooms": 12,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [
+    {
+      "room_type": "double",
+      "rooms": 12
+    }
+  ],
+  "guests": 24,
+  "meals": [
+    {
+      "meal": "breakfast",
+      "days": 3,
+      "guests": null
+    }
+  ],
+  "company": null,
+  "group_type": "leisure",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "es",
+  "confidence": 0.9,
+  "summary": "Family reunion of 24, 12 double rooms, 14 to 17 June, breakfast (written in Spanish)."
+}

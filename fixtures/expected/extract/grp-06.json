@@ -1,0 +1,19 @@
+{
+  "arrival": "2027-06-10",
+  "departure": "2027-06-12",
+  "rooms": 3,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [],
+  "guests": 8,
+  "meals": [],
+  "company": null,
+  "group_type": "leisure",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "en",
+  "confidence": 0.95,
+  "summary": "Family reunion, 3 rooms for 2 nights."
+}

@@ -1,0 +1,21 @@
+{
+  "arrival": "2027-05-17",
+  "departure": "2027-05-20",
+  "rooms": 12,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [],
+  "meals": [],
+  "budget": null,
+  "flexible_dates": false,
+  "reply_kind": "new_request",
+  "language": "en",
+  "guests": 24,
+  "company": "Fields Consulting",
+  "group_type": "corporate",
+  "questions": [
+    "We need a meeting room too."
+  ],
+  "confidence": 0.88,
+  "summary": "Sales retreat for 24 people, 12 rooms, 17 to 20 May (next May, as May 2026 has passed), plus a meeting room."
+}

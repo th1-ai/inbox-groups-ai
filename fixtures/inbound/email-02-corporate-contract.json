@@ -1,0 +1,26 @@
+{
+  "id": "grp-02",
+  "thread_id": "<grp-02@mail.example.com>",
+  "message_id": "<grp-02@mail.example.com>",
+  "from": "marcus.webb@acme-logistics.example.com",
+  "from_name": "Marcus Webb",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Corporate rate for June training week",
+  "body": "Hi,\n\nAcme Logistics is running a training week in New York and we need 8 rooms from 8 June to 13 June 2027 (that is 40 room-nights): 6 double rooms and 2 singles. Please send us our corporate rate.\n\nRegards,\nMarcus Webb\nAcme Logistics",
+  "received_at": "2027-03-03T09:30:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-02@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

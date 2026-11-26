@@ -1,0 +1,26 @@
+{
+  "id": "grp-04",
+  "thread_id": "<grp-04@mail.example.com>",
+  "message_id": "<grp-04@mail.example.com>",
+  "from": "dara.okafor@brightpath-training.example.com",
+  "from_name": "Dara Okafor",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "15 rooms for a training course 24-27 May",
+  "body": "Dear team,\n\nWe are bringing 15 colleagues for a training course from 24 May to 27 May 2027, one room each, doubles are fine. Coffee breaks for the group on two days.\n\nOur budget is tight. Can you do 15% off the room rate?\n\nDara Okafor\nBrightpath Training",
+  "received_at": "2027-03-04T08:10:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-04@mail.example.com>",
+    "In-Reply-To": "",
+    "References": "",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": ""
+}

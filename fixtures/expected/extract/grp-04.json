@@ -1,0 +1,25 @@
+{
+  "arrival": "2027-05-24",
+  "departure": "2027-05-27",
+  "rooms": 15,
+  "rooms_by_night": [],
+  "room_nights": null,
+  "room_mix": [],
+  "guests": 15,
+  "meals": [
+    {
+      "meal": "coffee_break",
+      "days": 2,
+      "guests": null
+    }
+  ],
+  "company": "Brightpath Training",
+  "group_type": "corporate",
+  "budget": null,
+  "flexible_dates": false,
+  "questions": [],
+  "reply_kind": "new_request",
+  "language": "en",
+  "confidence": 0.92,
+  "summary": "Training group of 15, 3 nights, coffee breaks on 2 days, asks for 15% off."
+}

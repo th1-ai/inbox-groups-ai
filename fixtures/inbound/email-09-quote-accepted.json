@@ -1,0 +1,26 @@
+{
+  "id": "grp-09",
+  "thread_id": "<grp-09@mail.example.com>",
+  "message_id": "<grp-09@mail.example.com>",
+  "from": "priya.raman@lakeside-retreats.example.com",
+  "from_name": "Priya Raman",
+  "to": [
+    "reservations@example.com"
+  ],
+  "subject": "Re: Your group quote for 13-16 May [Q-GRP-20270302-0001]",
+  "body": "Hello,\n\nWe accept the quote. Please go ahead and send us the contract.\n\nPriya Raman",
+  "received_at": "2027-03-08T10:00:00Z",
+  "folder": "INBOX",
+  "headers": {
+    "Message-ID": "<grp-09@mail.example.com>",
+    "In-Reply-To": "<q1@mail.example.com>",
+    "References": "<q1@mail.example.com>",
+    "Auto-Submitted": "",
+    "List-Id": "",
+    "List-Unsubscribe": "",
+    "Precedence": "",
+    "X-Autoreply": "",
+    "X-Autorespond": ""
+  },
+  "in_reply_to": "<q1@mail.example.com>"
+}
